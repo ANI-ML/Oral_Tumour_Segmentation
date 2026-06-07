@@ -1,0 +1,1703 @@
+=> Database and media directory: C:\Users\sshuser\AppData\Local\label-studio\label-studio
+=> Static URL is set to: /static/
+=> Database and media directory: c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio
+=> Static URL is set to: /static/
+c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio\.env not found - if you're not configuring your environment separately, check this.
+get 'SECRET_KEY' casted as '<class 'str'>' with default ''
+Warning: SECRET_KEY not found in environment variables. Will generate a random key.
+Starting new HTTPS connection (1): pypi.org:443
+https://pypi.org:443 "GET /pypi/label-studio/json HTTP/1.1" 200 36245
+C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\django\db\backends\utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+Initializing database..
+Normalized 0/0 LocalFilesImportStorage paths
+Normalized 0/0 LocalFilesExportStorage paths
+May 30, 2026 - 14:46:41
+Django version 5.1.15, using settings 'label_studio.core.settings.label_studio'
+Starting development server at http://0.0.0.0:8080/
+Quit the server with CTRL-BREAK.
+
+[2026-05-30 14:46:45,235] [django.server::log_message::213] [INFO] "GET /react-app/runtime.js?v=2a9bfb HTTP/1.1" 200 5034
+[2026-05-30 14:46:45,235] [django.server::log_message::213] [INFO] "GET /react-app/runtime.js?v=2a9bfb HTTP/1.1" 200 5034
+[2026-05-30 14:46:45,237] [django.server::log_message::213] [INFO] "GET /static/fonts/Figtree-SemiBold.ttf HTTP/1.1" 200 40852
+[2026-05-30 14:46:45,237] [django.server::log_message::213] [INFO] "GET /static/fonts/Figtree-SemiBold.ttf HTTP/1.1" 200 40852
+[2026-05-30 14:46:45,249] [django.server::log_message::213] [INFO] "GET /static/js/jquery.min.e6c2415c0ace.js HTTP/1.1" 200 87462
+[2026-05-30 14:46:45,249] [django.server::log_message::213] [INFO] "GET /static/js/jquery.min.e6c2415c0ace.js HTTP/1.1" 200 87462
+[2026-05-30 14:46:45,251] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-05-30 14:46:45,251] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-05-30 14:46:45,254] [django.server::log_message::213] [INFO] "GET /react-app/vendor.js?v=1 HTTP/1.1" 200 280541
+[2026-05-30 14:46:45,254] [django.server::log_message::213] [INFO] "GET /react-app/vendor.js?v=1 HTTP/1.1" 200 280541
+[2026-05-30 14:46:45,283] [django.server::log_message::213] [INFO] "GET /react-app/main.js?v=2a9bfb HTTP/1.1" 200 2497373
+[2026-05-30 14:46:45,283] [django.server::log_message::213] [INFO] "GET /react-app/main.js?v=2a9bfb HTTP/1.1" 200 2497373
+[2026-05-30 14:46:45,537] [core.utils.common::custom_exception_handler::97] [ERROR] f262696d-2379-4595-a63c-d79527e1090f Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 14:46:45,547] [django.request::log_response::253] [WARNING] Unauthorized: /api/current-user/whoami
+[2026-05-30 14:46:45,547] [django.request::log_response::253] [WARNING] Unauthorized: /api/current-user/whoami
+[2026-05-30 14:46:45,549] [django.server::log_message::213] [WARNING] "GET /api/current-user/whoami HTTP/1.1" 401 155
+[2026-05-30 14:46:45,549] [django.server::log_message::213] [WARNING] "GET /api/current-user/whoami HTTP/1.1" 401 155
+[2026-05-30 14:46:45,600] [core.utils.common::custom_exception_handler::97] [ERROR] f22b340d-85bd-4b7a-8ab0-a35574402d5d Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 14:46:45,602] [core.utils.common::custom_exception_handler::97] [ERROR] 20f26472-837b-447a-ab29-1e59bb31c8f5 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 14:46:45,606] [django.server::log_message::213] [INFO] "GET /api/version HTTP/1.1" 200 1123
+[2026-05-30 14:46:45,606] [django.server::log_message::213] [INFO] "GET /api/version HTTP/1.1" 200 1123
+[2026-05-30 14:46:45,609] [django.request::log_response::253] [WARNING] Unauthorized: /api/projects/
+[2026-05-30 14:46:45,609] [django.request::log_response::253] [WARNING] Unauthorized: /api/projects/
+[2026-05-30 14:46:45,610] [django.server::log_message::213] [WARNING] "GET /api/projects?ids=1&page_size=1 HTTP/1.1" 401 155
+[2026-05-30 14:46:45,610] [django.server::log_message::213] [WARNING] "GET /api/projects?ids=1&page_size=1 HTTP/1.1" 401 155
+[2026-05-30 14:46:45,613] [django.request::log_response::253] [WARNING] Unauthorized: /api/projects/
+[2026-05-30 14:46:45,613] [django.request::log_response::253] [WARNING] Unauthorized: /api/projects/
+[2026-05-30 14:46:45,613] [django.server::log_message::213] [WARNING] "GET /api/projects?page_size=10 HTTP/1.1" 401 155
+[2026-05-30 14:46:45,613] [django.server::log_message::213] [WARNING] "GET /api/projects?page_size=10 HTTP/1.1" 401 155
+[2026-05-30 14:46:45,663] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-30 14:46:45,663] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-30 14:46:45,671] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-30 14:46:45,671] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-30 14:46:45,710] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-05-30 14:46:45,710] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-05-30 14:46:45,721] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-05-30 14:46:45,721] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-05-30 14:46:45,775] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-05-30 14:46:45,775] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-05-30 14:46:45,775] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-05-30 14:46:45,775] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-05-30 14:46:45,777] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-05-30 14:46:45,777] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-05-30 14:46:45,876] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-05-30 14:46:45,876] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-05-30 14:46:45,969] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-05-30 14:46:45,969] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-05-30 14:46:45,972] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-05-30 14:46:45,972] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-05-30 14:46:45,972] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-05-30 14:46:45,972] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-05-30 14:46:47,789] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221
+[2026-05-30 14:46:47,789] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221
+[2026-05-30 15:13:02,054] [core.utils.common::custom_exception_handler::97] [ERROR] 591a4918-935b-4dcc-b5c0-518a4e6b1c22 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:13:02,057] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:02,057] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:02,057] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:13:02,057] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:13:22,157] [core.utils.common::custom_exception_handler::97] [ERROR] b2bdc450-ae82-4d94-8b76-58ac361530eb Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:13:22,158] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:22,158] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:22,159] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:13:22,159] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:13:42,277] [core.utils.common::custom_exception_handler::97] [ERROR] 1314dff1-766c-4c2e-99df-6113e32f724e Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:13:42,279] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:42,279] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:13:42,279] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:13:42,279] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:02,321] [core.utils.common::custom_exception_handler::97] [ERROR] 9f18bdae-3233-400b-98e9-56492a10cff8 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:14:02,323] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:02,323] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:02,323] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:02,323] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:22,366] [core.utils.common::custom_exception_handler::97] [ERROR] dbeb4bfa-fc35-4802-9a2f-271d68cdefb3 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:14:22,368] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:22,368] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:22,368] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:22,368] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:42,471] [core.utils.common::custom_exception_handler::97] [ERROR] 8a2e0a0f-2887-4f09-9289-c509b35cf939 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:14:42,472] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:42,472] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:14:42,473] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:14:42,473] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:02,513] [core.utils.common::custom_exception_handler::97] [ERROR] ca5a8280-5ec7-4a55-8a9a-d2bd1988f06a Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:15:02,515] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:02,515] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:02,515] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:02,515] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:22,556] [core.utils.common::custom_exception_handler::97] [ERROR] e81570d6-f2a3-4437-9c52-e15fb73cdae9 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:15:22,557] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:22,557] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:22,558] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:22,558] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:42,682] [core.utils.common::custom_exception_handler::97] [ERROR] 7ecc59a3-8fc2-4aaf-b80a-7de4b598f883 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:15:42,684] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:42,684] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:15:42,684] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:15:42,684] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:02,723] [core.utils.common::custom_exception_handler::97] [ERROR] 559d6a4b-a700-48fe-a430-29773196b7f5 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:16:02,725] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:02,725] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:02,725] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:02,725] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:22,771] [core.utils.common::custom_exception_handler::97] [ERROR] 2039c7e9-38fa-4269-8163-8fdc5b8c4bc9 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:16:22,773] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:22,773] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:22,773] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:22,773] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:42,818] [core.utils.common::custom_exception_handler::97] [ERROR] 6d231f50-49ba-4f14-b75f-0fd470b595e8 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:16:42,820] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:42,820] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:16:42,821] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:16:42,821] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:02,900] [core.utils.common::custom_exception_handler::97] [ERROR] 59921776-d3b2-463a-8d82-ec2aa2b728ad Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:17:02,902] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:02,902] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:02,902] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:02,902] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:22,944] [core.utils.common::custom_exception_handler::97] [ERROR] 634e71ae-715c-49a8-9ffd-59ef01df3568 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:17:22,945] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:22,945] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:22,945] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:22,945] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:42,988] [core.utils.common::custom_exception_handler::97] [ERROR] 339857cd-da53-42e7-a7a5-88b4cbd6362e Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:17:42,989] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:42,989] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:17:42,990] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:17:42,990] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:03,035] [core.utils.common::custom_exception_handler::97] [ERROR] 45698d61-a67a-4bed-9bcf-ea87ef91fe1a Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:18:03,037] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:03,037] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:03,037] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:03,037] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:23,123] [core.utils.common::custom_exception_handler::97] [ERROR] 2b93513e-ef80-4df3-b900-55ff2df274ea Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:18:23,124] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:23,124] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:23,124] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:23,124] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:43,240] [core.utils.common::custom_exception_handler::97] [ERROR] 0ca49f1f-93a9-4867-b8ad-622e160aac09 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:18:43,242] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:43,242] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:18:43,242] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:18:43,242] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:03,290] [core.utils.common::custom_exception_handler::97] [ERROR] ecfa77b6-85cb-4740-bbf0-837be02bc93f Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:19:03,292] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:03,292] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:03,292] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:03,292] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:23,421] [core.utils.common::custom_exception_handler::97] [ERROR] 44840eeb-e31f-4127-8643-4182dc39fcc4 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:19:23,423] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:23,423] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:23,423] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:23,423] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:43,463] [core.utils.common::custom_exception_handler::97] [ERROR] 7aa17445-2155-4d28-a4e0-6a223c1f58e8 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:19:43,466] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:43,466] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:19:43,466] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:19:43,466] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:03,537] [core.utils.common::custom_exception_handler::97] [ERROR] ea8ac1da-b400-4ffe-8b3f-7c5fa372348c Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:20:03,539] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:03,539] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:03,539] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:03,539] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:23,585] [core.utils.common::custom_exception_handler::97] [ERROR] a07b92f7-c62d-4dc1-a5c7-70af45e0089b Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:20:23,586] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:23,586] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:23,586] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:23,586] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:43,643] [core.utils.common::custom_exception_handler::97] [ERROR] 8cd10b08-7b81-4ea2-8858-f4f9c23e3ed0 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:20:43,645] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:43,645] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:20:43,645] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:20:43,645] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:03,690] [core.utils.common::custom_exception_handler::97] [ERROR] 40837341-92aa-43b7-b9d7-bcfb2c47e8d6 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:21:03,691] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:03,691] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:03,693] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:03,693] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:23,735] [core.utils.common::custom_exception_handler::97] [ERROR] c33e9f6d-371e-4fb6-8933-b3a4b7ca599d Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:21:23,736] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:23,736] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:23,737] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:23,737] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:43,778] [core.utils.common::custom_exception_handler::97] [ERROR] 17d65cf1-5864-4d10-b056-be86ef27c6dd Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:21:43,781] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:43,781] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:21:43,781] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:21:43,781] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:03,863] [core.utils.common::custom_exception_handler::97] [ERROR] ffa2c18b-5f64-4ea7-876e-3e44b152bf64 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:22:03,865] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:03,865] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:03,866] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:03,866] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:23,911] [core.utils.common::custom_exception_handler::97] [ERROR] f915e4f3-08bf-42e7-90ce-1fe40b535a40 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:22:23,912] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:23,912] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:23,913] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:23,913] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:43,958] [core.utils.common::custom_exception_handler::97] [ERROR] 867d4150-fa33-4b1f-8ea4-029d88f0b114 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:22:43,960] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:43,960] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:22:43,960] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:22:43,960] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:04,004] [core.utils.common::custom_exception_handler::97] [ERROR] 306ed9a9-3a1a-417f-858a-d2de643376d7 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:23:04,005] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:04,005] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:04,006] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:04,006] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:24,084] [core.utils.common::custom_exception_handler::97] [ERROR] b9514025-1b51-4dbd-8e2d-07763715cb02 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:23:24,085] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:24,085] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:24,085] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:24,085] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:44,131] [core.utils.common::custom_exception_handler::97] [ERROR] 215be067-2143-416d-856e-c7a1d58b3f9c Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:23:44,132] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:44,132] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:23:44,132] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:23:44,132] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:04,174] [core.utils.common::custom_exception_handler::97] [ERROR] a9488090-7b8b-4ca4-b3cb-26475010ed21 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:24:04,176] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:04,176] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:04,177] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:04,177] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:24,215] [core.utils.common::custom_exception_handler::97] [ERROR] 278e8c89-9c1b-4b30-9902-83a246fb4d1a Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:24:24,217] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:24,217] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:24,217] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:24,217] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:44,259] [core.utils.common::custom_exception_handler::97] [ERROR] 32a59664-0204-4bf9-b0a9-ba9ab2f6c2c3 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:24:44,262] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:44,262] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:24:44,262] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:24:44,262] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:04,333] [core.utils.common::custom_exception_handler::97] [ERROR] 09ebf36f-c9a7-42b3-b227-3ed390576c90 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:25:04,335] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:04,335] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:04,335] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:04,335] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:24,377] [core.utils.common::custom_exception_handler::97] [ERROR] 7de4daab-eebf-46e8-b51a-bfaea59124af Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:25:24,378] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:24,378] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:24,378] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:24,378] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:44,421] [core.utils.common::custom_exception_handler::97] [ERROR] c6d610ce-fd1a-47fe-8aab-e2591044f473 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:25:44,422] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:44,422] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:25:44,423] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:25:44,423] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:04,467] [core.utils.common::custom_exception_handler::97] [ERROR] 3959e284-9c4f-44a4-93f2-8481256d0c38 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:26:04,468] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:04,468] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:04,469] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:04,469] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:24,566] [core.utils.common::custom_exception_handler::97] [ERROR] 2e4d37ec-85de-4ac7-9cfc-f98e61c1deb7 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:26:24,568] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:24,568] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:24,568] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:24,568] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:44,612] [core.utils.common::custom_exception_handler::97] [ERROR] 77fa4ae5-b14d-4076-80db-2655e63fe150 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:26:44,614] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:44,614] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:26:44,614] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:26:44,614] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:04,655] [core.utils.common::custom_exception_handler::97] [ERROR] 51f2ffa7-8a3f-4b9d-814f-b9525e85b6c4 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:27:04,657] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:04,657] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:04,657] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:04,657] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:24,703] [core.utils.common::custom_exception_handler::97] [ERROR] 8b2a03e8-182f-41e7-a582-38736ae0e280 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:27:24,705] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:24,705] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:24,705] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:24,705] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:44,787] [core.utils.common::custom_exception_handler::97] [ERROR] 4472db6d-cedf-4592-a193-03ba70af0f42 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:27:44,788] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:44,788] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:27:44,789] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:27:44,789] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:04,831] [core.utils.common::custom_exception_handler::97] [ERROR] 595ac657-df16-42a2-854f-dbc80463de72 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:28:04,832] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:04,832] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:04,833] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:04,833] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:24,874] [core.utils.common::custom_exception_handler::97] [ERROR] 6f8f9f90-da90-4914-9a8a-54f3f2d7a79b Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:28:24,875] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:24,875] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:24,876] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:24,876] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:44,922] [core.utils.common::custom_exception_handler::97] [ERROR] 7a9f1c0e-4679-4e0e-88d5-3505907bf6f2 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:28:44,924] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:44,924] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:28:44,924] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:28:44,924] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:05,022] [core.utils.common::custom_exception_handler::97] [ERROR] cfa5e810-0142-4bd1-b835-2abb75569294 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:29:05,024] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:05,024] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:05,024] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:05,024] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:25,069] [core.utils.common::custom_exception_handler::97] [ERROR] aa8961ca-72fe-49d6-b0ba-43e6926ed61b Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:29:25,070] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:25,070] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:25,071] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:25,071] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:45,109] [core.utils.common::custom_exception_handler::97] [ERROR] de69b4fd-ba15-4fda-a77c-00bfc13d67dd Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:29:45,110] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:45,110] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:29:45,111] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:29:45,111] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:05,232] [core.utils.common::custom_exception_handler::97] [ERROR] a2b55b16-f327-446f-90ad-c2f390861985 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:30:05,234] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:05,234] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:05,234] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:05,234] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:25,351] [core.utils.common::custom_exception_handler::97] [ERROR] d8e28629-383e-470f-8dbc-e0d75633d19c Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:30:25,352] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:25,352] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:25,353] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:25,353] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:45,395] [core.utils.common::custom_exception_handler::97] [ERROR] 54aa2ae2-a1b6-4b3a-82e2-51aeca1dd891 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:30:45,397] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:45,397] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:30:45,397] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:30:45,397] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:05,531] [core.utils.common::custom_exception_handler::97] [ERROR] 1e083572-beb6-44ce-be16-160ff4de07b5 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:31:05,533] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:05,533] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:05,533] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:05,533] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:25,577] [core.utils.common::custom_exception_handler::97] [ERROR] 8e510702-1872-480b-b68d-e7d63ee151c8 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:31:25,580] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:25,580] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:25,580] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:25,580] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:45,619] [core.utils.common::custom_exception_handler::97] [ERROR] 51b8e426-2852-49b9-8ae7-695bf1b0b34e Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:31:45,621] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:45,621] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:31:45,621] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:31:45,621] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:05,748] [core.utils.common::custom_exception_handler::97] [ERROR] 915b1529-cfcf-49bb-ac47-69a063fc6054 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:32:05,750] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:05,750] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:05,750] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:05,750] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:25,789] [core.utils.common::custom_exception_handler::97] [ERROR] d9f2e477-1b8e-4317-84b8-6f6c999f16c4 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:32:25,791] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:25,791] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:25,791] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:25,791] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:45,833] [core.utils.common::custom_exception_handler::97] [ERROR] 9e5c8c03-ee5c-49b0-9d74-953a2288407a Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:32:45,835] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:45,835] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:32:45,835] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:32:45,835] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:05,881] [core.utils.common::custom_exception_handler::97] [ERROR] ce81fc36-ae48-429e-8bf3-57eb92c510ea Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:33:05,883] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:05,883] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:05,883] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:05,883] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:25,971] [core.utils.common::custom_exception_handler::97] [ERROR] 6c972deb-d3f4-40b5-ba37-47d7faf35f8f Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:33:25,973] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:25,973] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:25,973] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:25,973] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:46,096] [core.utils.common::custom_exception_handler::97] [ERROR] ad8213f2-c5a8-470f-8367-cdd5ffac2531 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:33:46,098] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:46,098] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:33:46,098] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:33:46,098] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:06,144] [core.utils.common::custom_exception_handler::97] [ERROR] 55006746-70cd-47cb-9f17-404fc5ef107e Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:34:06,147] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:06,147] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:06,147] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:06,147] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:26,188] [core.utils.common::custom_exception_handler::97] [ERROR] e6941aff-7566-4267-b3ce-beb67f09cafd Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:34:26,190] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:26,190] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:26,190] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:26,190] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:46,310] [core.utils.common::custom_exception_handler::97] [ERROR] a8585fbf-5e4f-4397-9dd2-7c0deac226c8 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:34:46,311] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:46,311] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:34:46,312] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:34:46,312] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:06,362] [core.utils.common::custom_exception_handler::97] [ERROR] a6b5452f-fd76-400c-b698-adcef6cf6206 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:35:06,364] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:06,364] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:06,364] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:06,364] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:26,409] [core.utils.common::custom_exception_handler::97] [ERROR] a03364d1-ace9-4281-83b3-39dd4fd86cfd Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:35:26,410] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:26,410] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:26,411] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:26,411] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:46,539] [core.utils.common::custom_exception_handler::97] [ERROR] dfd6e5f2-8915-43c8-9e28-6c27e73a1db5 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:35:46,540] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:46,540] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:35:46,541] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:35:46,541] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:06,582] [core.utils.common::custom_exception_handler::97] [ERROR] 6e9b157a-c309-46e9-94de-824f2c930f80 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:36:06,584] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:06,584] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:06,584] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:06,584] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:26,627] [core.utils.common::custom_exception_handler::97] [ERROR] 313dc558-8dee-49d2-88a0-d6e391a3097a Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:36:26,629] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:26,629] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:26,629] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:26,629] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:46,673] [core.utils.common::custom_exception_handler::97] [ERROR] e6b87d94-c073-47ed-a7ee-5ccb4b8d4149 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:36:46,675] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:46,675] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:36:46,675] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:36:46,675] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:06,718] [core.utils.common::custom_exception_handler::97] [ERROR] a951efdd-e3f2-491f-acc7-5a16332111b6 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:37:06,720] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:06,720] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:06,720] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:06,720] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:26,761] [core.utils.common::custom_exception_handler::97] [ERROR] d85860f7-b89a-497b-b58d-2c321ba276b5 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:37:26,763] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:26,763] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:26,763] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:26,763] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:46,807] [core.utils.common::custom_exception_handler::97] [ERROR] 32edc231-3b85-48b9-9cd7-42aa61bbfb45 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:37:46,809] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:46,809] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:37:46,809] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:37:46,809] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:06,853] [core.utils.common::custom_exception_handler::97] [ERROR] dcd165b5-8f89-41d5-8928-6b5f9f5076a0 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:38:06,855] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:06,855] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:06,855] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:06,855] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:26,974] [core.utils.common::custom_exception_handler::97] [ERROR] ad5bd220-6a67-4e1b-8a18-c28390a433a1 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:38:26,976] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:26,976] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:26,976] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:26,976] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:47,017] [core.utils.common::custom_exception_handler::97] [ERROR] 4ca719b7-b5d0-4aa7-9e0b-602353ed59ea Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:38:47,018] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:47,018] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:38:47,019] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:38:47,019] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:07,066] [core.utils.common::custom_exception_handler::97] [ERROR] 2b7b9ae1-3a37-4093-a180-cf69c6646c87 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:39:07,068] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:07,068] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:07,069] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:07,069] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:27,190] [core.utils.common::custom_exception_handler::97] [ERROR] 6976a9d7-47af-4d32-bb73-11a4c8e8df82 Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:39:27,191] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:27,191] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:27,192] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:27,192] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:47,232] [core.utils.common::custom_exception_handler::97] [ERROR] 2d81bada-f6aa-430c-bb3d-0bc4772bd2ad Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:39:47,234] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:47,234] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:39:47,234] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:39:47,234] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:40:07,278] [core.utils.common::custom_exception_handler::97] [ERROR] 818c18ad-50d5-47e3-acf7-fd60b3643e2f Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:40:07,280] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:40:07,280] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:40:07,280] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:40:07,280] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:40:27,333] [core.utils.common::custom_exception_handler::97] [ERROR] 0696e302-4e74-4b86-b766-0593178c5b9e Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-30 15:40:27,334] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:40:27,334] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-30 15:40:27,334] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-30 15:40:27,334] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+=> Database and media directory: C:\Users\sshuser\AppData\Local\label-studio\label-studio
+=> Static URL is set to: /static/
+=> Database and media directory: c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio
+=> Static URL is set to: /static/
+Read environment variables from: c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio\.env
+get 'SECRET_KEY' casted as '<class 'str'>' with default ''
+Starting new HTTPS connection (1): pypi.org:443
+https://pypi.org:443 "GET /pypi/label-studio/json HTTP/1.1" 200 36245
+C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\django\db\backends\utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+May 31, 2026 - 08:14:27
+Django version 5.1.15, using settings 'label_studio.core.settings.label_studio'
+Starting development server at http://0.0.0.0:8080/
+Quit the server with CTRL-BREAK.
+
+[2026-05-31 08:14:30,955] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-31 08:14:30,955] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-05-31 08:14:31,063] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-05-31 08:14:31,063] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-05-31 08:14:31,113] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-05-31 08:14:31,113] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-05-31 08:14:31,116] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-05-31 08:14:31,116] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-05-31 08:14:31,214] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-05-31 08:14:31,214] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-05-31 08:14:31,215] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-05-31 08:14:31,215] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-05-31 08:14:31,421] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-05-31 08:14:31,421] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-05-31 08:14:31,425] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-05-31 08:14:31,425] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-05-31 08:14:31,438] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-05-31 08:14:31,438] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-05-31 08:14:31,439] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-05-31 08:14:31,439] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-05-31 08:14:31,537] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-05-31 08:14:31,537] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-05-31 08:14:33,219] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221
+[2026-05-31 08:14:33,219] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221
+[2026-05-31 08:27:23,583] [core.utils.common::custom_exception_handler::97] [ERROR] e380f959-a50d-4eaf-a073-518f8017921b Authentication credentials were not provided.
+Traceback (most recent call last):
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 497, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\sentry_sdk\integrations\django\__init__.py", line 336, in sentry_patched_drf_initial
+    return old_drf_initial(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 415, in initial
+    self.check_permissions(request)
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 333, in check_permissions
+    self.permission_denied(
+  File "C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\rest_framework\views.py", line 174, in permission_denied
+    raise exceptions.NotAuthenticated()
+rest_framework.exceptions.NotAuthenticated: Authentication credentials were not provided.
+[2026-05-31 08:27:23,588] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-31 08:27:23,588] [django.request::log_response::253] [WARNING] Unauthorized: /api/dm/project/
+[2026-05-31 08:27:23,589] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+[2026-05-31 08:27:23,589] [django.server::log_message::213] [WARNING] "GET /api/dm/project?interaction=timer&include=task_count%2Ctask_number%2Cannotation_count%2Cnum_tasks_with_annotations%2Cqueue_total&project=1 HTTP/1.1" 401 155
+=> Database and media directory: C:\Users\sshuser\AppData\Local\label-studio\label-studio
+=> Static URL is set to: /static/
+=> Database and media directory: c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio
+=> Static URL is set to: /static/
+Read environment variables from: c:\Users\sshuser\Documents\VetBenchmark\Oral_Tumour_Bounding\work\labelstudio\.env
+get 'SECRET_KEY' casted as '<class 'str'>' with default ''
+Starting new HTTPS connection (1): pypi.org:443
+https://pypi.org:443 "GET /pypi/label-studio/json HTTP/1.1" 200 36245
+C:\ProgramData\anaconda3\envs\labelstudio\Lib\site-packages\django\db\backends\utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+June 06, 2026 - 21:14:34
+Django version 5.1.15, using settings 'label_studio.core.settings.label_studio'
+Starting development server at http://0.0.0.0:8080/
+Quit the server with CTRL-BREAK.
+
+[2026-06-06 21:14:37,942] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-06-06 21:14:37,942] [django.server::log_message::213] [INFO] "GET / HTTP/1.1" 302 0
+[2026-06-06 21:14:37,999] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-06-06 21:14:37,999] [django.server::log_message::213] [INFO] "GET /user/login/ HTTP/1.1" 200 27445
+[2026-06-06 21:14:38,040] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-06-06 21:14:38,040] [django.server::log_message::213] [INFO] "GET /react-app/main.css?v=2a9bfb HTTP/1.1" 200 232558
+[2026-06-06 21:14:38,042] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-06-06 21:14:38,042] [django.server::log_message::213] [INFO] "GET /static/css/main.9be72da65a79.css HTTP/1.1" 200 28897
+[2026-06-06 21:14:38,081] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-06-06 21:14:38,081] [django.server::log_message::213] [INFO] "GET /static/css/login.f115716e9a7c.css HTTP/1.1" 200 7369
+[2026-06-06 21:14:38,093] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-06-06 21:14:38,093] [django.server::log_message::213] [INFO] "GET /static/css/fonts.hellix.ad84997f14b9.css HTTP/1.1" 200 366
+[2026-06-06 21:14:38,234] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-06-06 21:14:38,234] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-SemiBold.656fff162b3b.woff HTTP/1.1" 200 52680
+[2026-06-06 21:14:38,236] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-06-06 21:14:38,236] [django.server::log_message::213] [INFO] "GET /static/fonts/Hellix-Regular.ce7e7fc9354f.woff HTTP/1.1" 200 51972
+[2026-06-06 21:14:38,243] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-06-06 21:14:38,243] [django.server::log_message::213] [INFO] "GET /static/images/login-bg.2c7fadf7bd88.svg HTTP/1.1" 200 529
+[2026-06-06 21:14:38,248] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-06-06 21:14:38,248] [django.server::log_message::213] [INFO] "GET /static/images/heidi-tip.2e3228516929.svg HTTP/1.1" 200 39408
+[2026-06-06 21:14:38,448] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-06-06 21:14:38,448] [django.server::log_message::213] [INFO] "GET /heidi-tips HTTP/1.1" 200 9505
+[2026-06-06 21:14:39,033] [django.server::log_message::213] [INFO] "GET /static/images/favicon.8992b8aa4126.ico HTTP/1.1" 200 15406
+[2026-06-06 21:14:39,033] [django.server::log_message::213] [INFO] "GET /static/images/favicon.8992b8aa4126.ico HTTP/1.1" 200 15406
+[2026-06-06 21:14:40,211] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221
+[2026-06-06 21:14:40,211] [django.server::log_message::213] [INFO] "GET /sw.js HTTP/1.1" 200 6221

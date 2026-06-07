@@ -1,0 +1,9 @@
+path: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect
+train: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/folds/transforms_f1_train.txt
+val: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/folds/transforms_f1_val.txt
+names:
+  0: Glove
+  1: Tongue
+  2: Tooth
+  3: Tube
+  4: Tumour

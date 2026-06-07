@@ -1,0 +1,16 @@
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_5338.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_6231.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_5016.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_7409.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_6361.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_4399.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/29297F42-927D-4166-A0BD-D9AFCE2A048D_1_105_c.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_3195.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/80E1C9AE-C632-401F-B0C3-0C95D1475FC0.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/D0C26956-DBD1-4B6C-9785-99EC89CFCE30_1_105_c.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_5015.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_5187.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_6601.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/367DDC22-5AE0-4295-B272-EA170136704E_1_105_c.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_0584.jpg
+c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/images/IMG_0576.jpg

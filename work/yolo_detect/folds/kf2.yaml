@@ -1,0 +1,5 @@
+path: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect
+train: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/folds/kf2_train.txt
+val: c:/Users/sshuser/Documents/VetBenchmark/Oral_Tumour_Bounding/work/yolo_detect/folds/kf2_val.txt
+names:
+  0: tumour
